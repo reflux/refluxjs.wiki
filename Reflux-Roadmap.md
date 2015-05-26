@@ -4,6 +4,6 @@ Roadmap is currently under development and review. If you'd like to see somethin
 
 - isomorphic support
 - global reflux extend support
-- full documentation
+- full documentation (github pages)
 - es6 promises
 - es6 based refactoring and improvements
