@@ -1,0 +1,7 @@
+# Reflux Roadmap
+
+Roadmap is currently under development and review. If you'd like to see something added to our roadmap, please open an issue or contribute to an open issue.
+
+- isomorphic support
+- global reflux extend support
+- full documentation
